@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_vacancy_skills_merge",
+  "source_file": "Example-4.sas",
+  "source_blob_sha": "a41e4290481cd3f246648a47f5c762caec6267b9",
+  "source_commit": "d5d74479c38784561c127114460a82d1e2c00203",
+  "notes": "Groups per-vacancy key skills into one string (PROC SQL SELECT ... INTO :x SEPARATED BY ', '), then sorts and merges the vacancy list with the skills table BY vac_id -- the pattern Example-4 applies once per vacancy in its %do loop. Original called PROC HTTP twice per vacancy (list page, then detail page for key skills); this bundle writes two small sample JSON responses inline instead and copies each JSON-libname table into WORK before PROC SQL reads it (see t003/meta.json for why). PROC SORT + MERGE ... BY vac_id and the SEPARATED BY grouping are the author's own code, unmodified."
+}

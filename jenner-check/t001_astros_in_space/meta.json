@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_astros_in_space",
+  "source_file": "Example-1.sas",
+  "source_blob_sha": "97320ca9bb4466c0e72a71cf605d55c3859cd51a",
+  "source_commit": "d5d74479c38784561c127114460a82d1e2c00203",
+  "notes": "Prints who's currently in space (name/craft) via the JSON libname engine, exactly as authored. Original used PROC HTTP to fetch api.open-notify.org/astros.json; this bundle writes a bundled 10-row sample response inline (real ISS/Tiangong crew names, current as of 2024-2025) instead, and flattens the JSON to a top-level array since Jenner's automap only decomposes flat top-level arrays (the original wraps its array as {\"people\": [...]}, which the engine reports as an explicitly deferred case). PROC PRINT with its var list and title is unmodified."
+}

@@ -1,0 +1,81 @@
+NOTE: Option OBS changed to 100.
+NOTE: Fileref VACLIST assigned to temp file.
+NOTE: DATA _null_
+
+NOTE: Writing to fileref vaclist (/tmp/work/r_4ab4fe7107434000aacd6e20c6ddc44f/work/6f8dc1e5-79ba-4cbd-adc0-379516f64d3b/jenner_temp_VACLIST_47e1b0a8de5f4abd8be3ab7b382a9fc8.tmp)
+NOTE: DATA _null_ completed. Output written to fileref vaclist (/tmp/work/r_4ab4fe7107434000aacd6e20c6ddc44f/work/6f8dc1e5-79ba-4cbd-adc0-379516f64d3b/jenner_temp_VACLIST_47e1b0a8de5f4abd8be3ab7b382a9fc8.tmp)
+NOTE: Library VLIST assigned path=/tmp/work/r_4ab4fe7107434000aacd6e20c6ddc44f/work/6f8dc1e5-79ba-4cbd-adc0-379516f64d3b/jenner_temp_VACLIST_47e1b0a8de5f4abd8be3ab7b382a9fc8.tmp.
+NOTE: DATA work.vacancy1
+
+
+NOTE: Read 2 rows from vlist.root.
+NOTE: Wrote work.vacancy1 (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Fileref SKILLS1 assigned to temp file.
+NOTE: DATA _null_
+
+NOTE: Writing to fileref skills1 (/tmp/work/r_4ab4fe7107434000aacd6e20c6ddc44f/work/6f8dc1e5-79ba-4cbd-adc0-379516f64d3b/jenner_temp_SKILLS1_a2149997d5494d429f7210c93d714e24.tmp)
+NOTE: DATA _null_ completed. Output written to fileref skills1 (/tmp/work/r_4ab4fe7107434000aacd6e20c6ddc44f/work/6f8dc1e5-79ba-4cbd-adc0-379516f64d3b/jenner_temp_SKILLS1_a2149997d5494d429f7210c93d714e24.tmp)
+NOTE: Library SK1 assigned path=/tmp/work/r_4ab4fe7107434000aacd6e20c6ddc44f/work/6f8dc1e5-79ba-4cbd-adc0-379516f64d3b/jenner_temp_SKILLS1_a2149997d5494d429f7210c93d714e24.tmp.
+NOTE: DATA work.sk1
+
+
+NOTE: Read 3 rows from sk1.root.
+NOTE: Wrote work.sk1 (3 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Macro variable KEY_SKILLS_NAME1 = Работа с кассой, Клиентоориентированность, Внимательность
+NOTE: PROC SQL statement used.
+NOTE: Fileref SKILLS2 assigned to temp file.
+NOTE: DATA _null_
+
+NOTE: Writing to fileref skills2 (/tmp/work/r_4ab4fe7107434000aacd6e20c6ddc44f/work/6f8dc1e5-79ba-4cbd-adc0-379516f64d3b/jenner_temp_SKILLS2_7627da24d8f545b091fdfe30d38da340.tmp)
+NOTE: DATA _null_ completed. Output written to fileref skills2 (/tmp/work/r_4ab4fe7107434000aacd6e20c6ddc44f/work/6f8dc1e5-79ba-4cbd-adc0-379516f64d3b/jenner_temp_SKILLS2_7627da24d8f545b091fdfe30d38da340.tmp)
+NOTE: Library SK2 assigned path=/tmp/work/r_4ab4fe7107434000aacd6e20c6ddc44f/work/6f8dc1e5-79ba-4cbd-adc0-379516f64d3b/jenner_temp_SKILLS2_7627da24d8f545b091fdfe30d38da340.tmp.
+NOTE: DATA work.sk2
+
+
+NOTE: Read 2 rows from sk2.root.
+NOTE: Wrote work.sk2 (2 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Macro variable KEY_SKILLS_NAME2 = Ответственность, Работа в команде
+NOTE: PROC SQL statement used.
+NOTE: DATA work.vac_info1
+
+
+NOTE: Wrote work.vac_info1 (2 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=work.vacancy1
+
+NOTE: Read 2 rows from work.vacancy1.
+NOTE: Wrote work.vacancy1 (2 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=work.vac_info1
+
+NOTE: Read 2 rows from work.vac_info1.
+NOTE: Wrote work.vac_info1 (2 rows, 2 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA work.vacancy_full1
+
+NOTE: Stream 1 processed 2 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 2 processed 2 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote work.vacancy_full1 (2 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Вакансии с ключевыми навыками.
+NOTE: PROC PRINT data=work.vacancy_full1
+
+NOTE: PROC PRINT completed: 2 observations printed, 2 variables

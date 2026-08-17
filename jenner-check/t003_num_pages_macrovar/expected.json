@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T11:12:00Z",
+  "_captured_run_id": "r_20f2b53d42d942a1b2008b204d117697",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 1 rows from hh_p_num.num_pages.",
+    "NOTE: Macro variable NUM_PAGES =        3",
+    "num_pages resolved to 3 (0-indexed last page, from a 4-page response)",
+    "Pages to fetch: 0..3"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

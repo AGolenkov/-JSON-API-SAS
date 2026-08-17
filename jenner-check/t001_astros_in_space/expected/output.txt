@@ -1,0 +1,16 @@
+                               Кто сейчас в космосе? Дата: 01JAN2020
+
+
+  Obs                  name     craft
+-----  --------------------  --------
+    1  Oleg Kononenko        ISS
+    2  Nikolai Chub          ISS
+    3  Tracy Caldwell Dyson  ISS
+    4  Matthew Dominick      ISS
+    5  Michael Barratt       ISS
+    6  Jeanette Epps         ISS
+    7  Alexander Grebenkin   ISS
+    8  Li Guangsu            Tiangong
+    9  Li Cong               Tiangong
+   10  Ye Guangfu            Tiangong
+

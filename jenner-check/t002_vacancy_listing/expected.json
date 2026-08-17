@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T11:02:00Z",
+  "_captured_run_id": "r_01c5c8b9b98345ffb00225394ec164bd",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Library HH assigned path=",
+    "NOTE: PROC DATASETS library=HH",
+    "NOTE: PROC PRINT data=hh.root",
+    "NOTE: PROC PRINT completed: 4 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,22 @@
+NOTE: Option OBS changed to 100.
+NOTE: Fileref RESPONSE assigned to temp file.
+NOTE: DATA _null_
+
+NOTE: Writing to fileref response (/tmp/work/r_01c5c8b9b98345ffb00225394ec164bd/work/e0353297-4ade-4793-b680-5990b762730d/jenner_temp_RESPONSE_45285d00c1c146649df2d28242e86d3b.tmp)
+NOTE: DATA _null_ completed. Output written to fileref response (/tmp/work/r_01c5c8b9b98345ffb00225394ec164bd/work/e0353297-4ade-4793-b680-5990b762730d/jenner_temp_RESPONSE_45285d00c1c146649df2d28242e86d3b.tmp)
+NOTE: Library HH assigned path=/tmp/work/r_01c5c8b9b98345ffb00225394ec164bd/work/e0353297-4ade-4793-b680-5990b762730d/jenner_temp_RESPONSE_45285d00c1c146649df2d28242e86d3b.tmp.
+NOTE: PROC DATASETS library=HH
+
+NOTE: 
+                       Directory
+
+       Libref             HH
+       Engine             JSON
+       Physical Name      /tmp/work/r_01c5c8b9b98345ffb00225394ec164bd/work/e0353297-4ade-4793-b680-5990b762730d/jenner_temp_RESPONSE_45285d00c1c146649df2d28242e86d3b.tmp
+
+       (no members)
+
+NOTE: Option TITLE changed to Вакансии продавец-кассир.
+NOTE: PROC PRINT data=hh.root
+
+NOTE: PROC PRINT completed: 4 observations printed, 6 variables

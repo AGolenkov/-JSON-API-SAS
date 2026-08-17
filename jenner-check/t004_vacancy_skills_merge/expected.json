@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-17T11:18:00Z",
+  "_captured_run_id": "r_4ab4fe7107434000aacd6e20c6ddc44f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.vacancy_full1 (2 rows, 5 columns).",
+    "NOTE: PROC PRINT data=work.vacancy_full1",
+    "NOTE: PROC PRINT completed: 2 observations printed, 2 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

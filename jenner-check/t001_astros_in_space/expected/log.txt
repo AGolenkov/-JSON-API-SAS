@@ -1,0 +1,11 @@
+NOTE: Option OBS changed to 100.
+NOTE: Fileref RESPONSE assigned to temp file.
+NOTE: DATA _null_
+
+NOTE: Writing to fileref response (/tmp/work/r_acdca0b07f1a4dd6a88e7d6ae75ec56e/work/42338252-d2c2-48a5-87a0-e2e7f8e072e8/jenner_temp_RESPONSE_5c0927b81e1c461a8d045c8cc982afdb.tmp)
+NOTE: DATA _null_ completed. Output written to fileref response (/tmp/work/r_acdca0b07f1a4dd6a88e7d6ae75ec56e/work/42338252-d2c2-48a5-87a0-e2e7f8e072e8/jenner_temp_RESPONSE_5c0927b81e1c461a8d045c8cc982afdb.tmp)
+NOTE: Library ASTRO assigned path=/tmp/work/r_acdca0b07f1a4dd6a88e7d6ae75ec56e/work/42338252-d2c2-48a5-87a0-e2e7f8e072e8/jenner_temp_RESPONSE_5c0927b81e1c461a8d045c8cc982afdb.tmp.
+NOTE: Option TITLE changed to Кто сейчас в космосе? Дата: 01JAN2020.
+NOTE: PROC PRINT data=astro.root
+
+NOTE: PROC PRINT completed: 10 observations printed, 2 variables
