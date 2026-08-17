@@ -1,0 +1,32 @@
+NOTE: Option OBS changed to 100.
+NOTE: Fileref RESPONSE assigned to temp file.
+NOTE: DATA _null_
+
+NOTE: Writing to fileref response (/tmp/work/r_20f2b53d42d942a1b2008b204d117697/work/48caac02-296f-4a4b-90cf-6871295d73e1/jenner_temp_RESPONSE_9bb22c019abc4fc3a6f60b95e1170377.tmp)
+NOTE: DATA _null_ completed. Output written to fileref response (/tmp/work/r_20f2b53d42d942a1b2008b204d117697/work/48caac02-296f-4a4b-90cf-6871295d73e1/jenner_temp_RESPONSE_9bb22c019abc4fc3a6f60b95e1170377.tmp)
+NOTE: Fileref NUM_P assigned to temp file.
+NOTE: DATA _null_
+
+NOTE: Writing to fileref num_p (/tmp/work/r_20f2b53d42d942a1b2008b204d117697/work/48caac02-296f-4a4b-90cf-6871295d73e1/jenner_temp_NUM_P_3e1adb325e7e4e858a59bb4d5cf71961.tmp)
+NOTE: DATA _null_ completed. Output written to fileref num_p (/tmp/work/r_20f2b53d42d942a1b2008b204d117697/work/48caac02-296f-4a4b-90cf-6871295d73e1/jenner_temp_NUM_P_3e1adb325e7e4e858a59bb4d5cf71961.tmp)
+NOTE: Library HH_P_NUM assigned path=/tmp/work/r_20f2b53d42d942a1b2008b204d117697/work/48caac02-296f-4a4b-90cf-6871295d73e1/jenner_temp_RESPONSE_9bb22c019abc4fc3a6f60b95e1170377.tmp.
+NOTE: DATA work.num_pages
+
+
+NOTE: Read 1 rows from hh_p_num.num_pages.
+NOTE: Wrote work.num_pages (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Macro variable NUM_PAGES =        3
+NOTE: PROC SQL statement used.
+NOTE: num_pages resolved to 3 (0-indexed last page, from a 4-page response)
+NOTE: DATA _null_
+
+Pages to fetch: 0..3
+
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_vacancy_listing",
+  "source_file": "Example-2.sas, hh_vac.map",
+  "source_blob_sha": "9ea02e2b34cb8e19dd5557994b85a798f57d19d7",
+  "source_commit": "d5d74479c38784561c127114460a82d1e2c00203",
+  "notes": "Lists vacancy search results (vac_name/area_name/employer_name/salary_from/salary_to/salary_currency) using the exact field names from the repo's own hh_vac.map. Original called PROC HTTP against api.hh.ru/vacancies and routed the response through hh_vac.map (map=) to flatten items[] into a Vacancy dataset; this bundle writes a 4-row sample response inline (one row with a null salary_from, one with a null salary_to, to exercise the missing-value path) and ships it pre-flattened as a top-level array, since map=-driven decomposition of a nested array hits the same automap limitation as the unmapped case on Jenner today. PROC DATASETS + PROC PRINT with its var list and title are unmodified."
+}

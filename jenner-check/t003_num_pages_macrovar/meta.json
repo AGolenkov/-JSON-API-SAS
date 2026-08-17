@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_num_pages_macrovar",
+  "source_file": "Example-3.sas, num_pages.map",
+  "source_blob_sha": "878d041cc333c55f16676fa27a1d36a12c109a00",
+  "source_commit": "d5d74479c38784561c127114460a82d1e2c00203",
+  "notes": "Reads a paging count out of a JSON response and into a macro variable via PROC SQL SELECT ... INTO, exactly the pattern %create_all_vac_data loops on with %DO i=0 %TO &num_pages. Original called PROC HTTP against api.hh.ru/vacancies; this bundle writes a sample response inline and reproduces num_pages.map verbatim (its flat-object shape needs no reshaping). One substitution was required beyond the HTTP swap: PROC SQL cannot yet resolve a JSON-libname-engine table directly on Jenner (confirmed separately: PROC PRINT/PROC DATASETS read the same table fine, PROC SQL reports 'File ... .DATA does not exist' on the identical reference, mapped or automapped) -- so a DATA step copies hh_p_num.num_pages into work.num_pages before the SELECT. The SELECT INTO, %cmpres cleanup, and pages-1 arithmetic are unmodified."
+}
